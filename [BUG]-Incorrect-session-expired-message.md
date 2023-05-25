@@ -6,11 +6,11 @@
 
 ## Expected Behaviour
 
-The user should be logged out with a clear message: Session expired, please log in again.
+The user should be logged out with a clear message: `Session expired, please log in again.`
 
 ## Actual Behaviour
 
-The user is logged out but the message presented is not very clear: 'Epic sadface: You can only access '/**.html' when you are logged in.'
+The user is logged out but the message presented is not very clear: `Epic sadface: You can only access '/**.html' when you are logged in.`
 
 ## Evidence
 
