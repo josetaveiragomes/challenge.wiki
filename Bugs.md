@@ -3,3 +3,4 @@ In this page you will find the list of all the bugs found in the application dur
 * [Incorrect login button state](https://github.com/josetaveiragomes/challenge/wiki/%5BBUG%5D-Incorrect-login-button-state)
 * [Incorrect session expired message](https://github.com/josetaveiragomes/challenge/wiki/%5BBUG%5D-Incorrect-session-expired-message)
 * [Incorrect app state after using the reset app state option](https://github.com/josetaveiragomes/challenge/wiki/%5BBUG%5D-Incorrect-app-state-after-using-the-reset-app-state-option)
+* [Incorrect item base state](https://github.com/josetaveiragomes/challenge/wiki/%5BBUG%5D-Incorrect-item-base-state)
