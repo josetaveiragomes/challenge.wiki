@@ -9,4 +9,4 @@ The page load should not take more than 3 seconds.
 
 ## Actual Behaviour
 
-The page load takes more than 3 seconds.
+The page load takes around 5 seconds.
