@@ -1,7 +1,7 @@
 ## Steps to Reproduce
 
 1. Login in the app using the 'standard_user'
-2. Wait for at least 10 minutes
+2. Wait for at least 10 minutes (or edit the cookie value to a time in the past)
 3. Try navigating to the Cart page (for e.g.)
 
 ## Expected Behaviour
