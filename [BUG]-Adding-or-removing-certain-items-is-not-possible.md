@@ -2,18 +2,15 @@
 
 1. Login in the app using the 'problem_user'
 2. Try to add `Sauce Labs Fleece Jacket` to the cart
-
-Also
-
 3. Add the `Sauce Labs Bike Light` to the cart
 4. Try to remove the `Sauce Labs Bike Light` from the cart
 
 ## Expected Behaviour
 
-The item `Sauce Labs Fleece Jacket` should be added to the cart.
-The item `Sauce Labs Bike Light` should be removed from the cart.
+* The item `Sauce Labs Fleece Jacket` should be added to the cart.
+* The item `Sauce Labs Bike Light` should be removed from the cart.
 
 ## Actual Behaviour
 
-The item `Sauce Labs Fleece Jacket` is not in the cart.
-The item `Sauce Labs Bike Light` cannot be removed from the cart.
+* The item `Sauce Labs Fleece Jacket` is not in the cart.
+* The item `Sauce Labs Bike Light` cannot be removed from the cart.
