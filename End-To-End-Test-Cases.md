@@ -12,6 +12,7 @@ Pre-requirements:
 | Action | Data | Result |
 | ------ | ---- | ------ |
 | Log in with user | Use one of the three users | Log in is successful |
+| Change the filter | Filter option: Name (Z to A) | The items should be in reverse alphabetical order |
 | Add one item to the cart | Item: 'Sauce Labs Onesie' | Item will be added successfully in the cart with total of 1 |
 | Add one item to the cart | Item: 'Sauce Labs Fleece Jacket' | Item will be added successfully in the cart with total of 2 |
 | Add adds one item to the cart | Item: 'Sauce Labs Bike Light' | Item will be added successfully in the cart with total of 3 |
@@ -21,3 +22,4 @@ Pre-requirements:
 | Add the personal information | <ul><li>First Name: Jose</li><li>Last Name: Taveira</li><li>Zip Code: 4000-101</li></ul> | Information added successfully |
 | Press the Continue button | | The Checkout step two Page should be open with: <ul><li>Item List</li><li>Item: 'Sauce Labs Onesie' </li><li>Item: 'Sauce Labs Bike Light'</li><li>Payment Information</li><li>Shipping Information</li><li>Price Total</li></ul>|
 | Press the Finish button | | The Checkout complete Page should be open and the purchase successful |
+| Press the Back Home button | | The Inventory Page should be open and no items are in the Cart |
