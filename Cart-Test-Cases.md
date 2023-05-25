@@ -34,7 +34,7 @@
     When the user presses the Cart Icon
     Then he should be redirected to the Cart Page
     And the Cart button should have a badge with the number of items (1)
-    And the item should be listed with the correct information (quantity, name, description, price, visible remove button)
+    And the item should have the correct information (quantity, name, description, price, visible remove button)
     And the Checkout button should be enabled
     And the Continue Shopping button should be enabled
     And the secondary header should display 'Your Cart' for title
@@ -45,7 +45,7 @@
     When the user changes the quantity of the item to 5
     Then the item quantity should be updated accordingly
     And the Cart button should have a badge with the number of items (5)
-    And the item should be listed with the correct information (quantity, name, description, price, visible remove button)
+    And the item should have the correct information (quantity, name, description, price, visible remove button)
     And the Checkout button should be enabled
     And the Continue Shopping button should be enabled
     And the secondary header should display 'Your Cart' for title
