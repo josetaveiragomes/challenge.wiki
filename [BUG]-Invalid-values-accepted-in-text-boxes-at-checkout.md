@@ -7,7 +7,7 @@
 
 ## Expected Behaviour
 
-The user should only be able to user the adequate values in each text box:
+The user should only be able to use the adequate values in each text box:
 * Names: Only alphabetical values
 * Zip code: numbers and some symbols (depends on the countries)
 
