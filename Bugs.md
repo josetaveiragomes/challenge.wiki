@@ -6,3 +6,4 @@ In this page you will find the list of all the bugs found in the application dur
 * [Incorrect item base state](https://github.com/josetaveiragomes/challenge/wiki/%5BBUG%5D-Incorrect-item-base-state)
 * [Incorrect cart base state](https://github.com/josetaveiragomes/challenge/wiki/%5BBUG%5D-Incorrect-cart-base-state)
 * [Change item quantity in cart is not working](https://github.com/josetaveiragomes/challenge/wiki/%5BBUG%5D-Change-item-quantity-in-cart-is-not-working)
+* [Invalid values accepted in text boxes at checkout](https://github.com/josetaveiragomes/challenge/wiki/%5BBUG%5D-Invalid-values-accepted-in-text-boxes-at-checkout)
