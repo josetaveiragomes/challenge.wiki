@@ -6,7 +6,7 @@
 
 ## Expected Behaviour
 
-The cart should be empty, the filter should be the default one and the items should have the `Add to cart` button
+The cart should be empty, the filter should be `Name (A to Z)` and the items should have the `Add to cart` button
 
 ## Actual Behaviour
 
