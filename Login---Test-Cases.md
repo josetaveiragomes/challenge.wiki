@@ -32,9 +32,9 @@
   So we should never see these messages when pressing the button, but rather somewhere else as help. It is debatable.
 
   Examples:
-  | Username          | Password       | Message                                                                    |
-  | ----------------- | -------------- | -------------------------------------------------------------------------- |
-  | 'locked_out_user' | 'secret_sauce' |'Epic sadface: Sorry, this user has been locked out.'                       |
-  | 'invalid_user'    | 'secret_sauce' |'Epic sadface: Username and password do not match any user in this service' |
-  |                   | 'secret_sauce' |'Epic sadface: Username is required'                                        |
-  | 'invalid_user'    |                |'Epic sadface: Password is required'                                        |
+  | Username        | Password     | Message                                                                    |
+  | --------------- | ------------ | -------------------------------------------------------------------------- |
+  | locked_out_user | secret_sauce | Epic sadface: Sorry, this user has been locked out.                        |
+  | invalid_user    | secret_sauce | Epic sadface: Username and password do not match any user in this service  |
+  |                 | secret_sauce | Epic sadface: Username is required                                         |
+  | invalid_user    |              | Epic sadface: Password is required                                         |
