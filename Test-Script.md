@@ -1,1 +1,7 @@
-Todo
+In this section, we can check our test script:
+
+| Test ID | Category | Test Case | Result | Bugs | Comments |
+| ------- | -------- | --------  | ------ | ---- | -------- |
+| 001     | Login    | [Login button state](https://github.com/josetaveiragomes/challenge/wiki/Login---Test-Cases#scenario-login-button-state) | :x::question: | ADD Link to Bug | This scenario may be valid or not depending on how the logic of the buttons is to be implemented. Either the buttons are always enabled and provide a feedback message to the user or they are disabled by default and only enable themselves when the appropriate conditions are met. I am going to assume this is an incorrect behaviour, although I would check the requirements or with the PM. |
+| 002     | Login    | [Login with standard user](https://github.com/josetaveiragomes/challenge/wiki/Login---Test-Cases#scenario-login-button-state) | :heavy_check_mark::heavy_check_mark: | N/A | Working as intended. |
+| 003     | Login    | [Login with invalid user](https://github.com/josetaveiragomes/challenge/wiki/Login---Test-Cases#scenario-outline-login-with-invalid-user) | :heavy_check_mark::question: | N/A | This one is debatable since the error messages have the 'Epic sadface' text value which should either be how it was requested to be implemented, or it could instead have an emoji in the message. Depending on the requirements, this could either be a Failed or Passed. I am going to assume the message is correct, although I would check the requirements or with the PM. |
