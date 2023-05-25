@@ -1,4 +1,4 @@
-This sections lists all the possible improvements I found that could be made to the website (by page).
+This sections lists all the possible improvements I found that could be made to the website.
 
 ## Login Page
 
