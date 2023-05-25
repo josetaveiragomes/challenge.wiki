@@ -1,3 +1,5 @@
 In this page you will find the list of all the bugs found in the application during the test execution:
 
+* [Incorrect login button state](https://github.com/josetaveiragomes/challenge/wiki/%5BBUG%5D-Incorrect-login-button-state)
+* [Incorrect session expired message](https://github.com/josetaveiragomes/challenge/wiki/%5BBUG%5D-Incorrect-session-expired-message)
 * TODO
