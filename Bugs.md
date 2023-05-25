@@ -8,3 +8,4 @@ In this page you will find the list of all the bugs found in the application dur
 * [Change item quantity in cart is not working](https://github.com/josetaveiragomes/challenge/wiki/%5BBUG%5D-Change-item-quantity-in-cart-is-not-working)
 * [Invalid values accepted in text boxes at checkout](https://github.com/josetaveiragomes/challenge/wiki/%5BBUG%5D-Invalid-values-accepted-in-text-boxes-at-checkout)
 * [Performance issue on inventory page](https://github.com/josetaveiragomes/challenge/wiki/%5BBUG%5D-Performance-issue-on-inventory-page)
+* [Wrong item image](https://github.com/josetaveiragomes/challenge/wiki/%5BBUG%5D-Wrong-item-image)
