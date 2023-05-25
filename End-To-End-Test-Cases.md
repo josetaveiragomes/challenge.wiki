@@ -16,6 +16,7 @@ Tests covered in this flow:
 * [Inventory base state](https://github.com/josetaveiragomes/challenge/wiki/Inventory-Test-Cases#scenario-inventory-base-state)
 * [Inventory add one item](https://github.com/josetaveiragomes/challenge/wiki/Inventory-Test-Cases#scenario-inventory-add-one-item)
 * [Inventory remove one item](https://github.com/josetaveiragomes/challenge/wiki/Inventory-Test-Cases#scenario-inventory-remove-one-item)
+* [Item base state](https://github.com/josetaveiragomes/challenge/wiki/Item-Test-Cases#scenario-item-base-state)
 * [Cart remove item](https://github.com/josetaveiragomes/challenge/wiki/Cart-Test-Cases#scenario-cart-remove-item)
 * [Cart has one item](https://github.com/josetaveiragomes/challenge/wiki/Cart-Test-Cases#scenario-cart-has-one-item)
 * [Checkout Step One base state](https://github.com/josetaveiragomes/challenge/wiki/Checkout-Test-Cases#scenario-checkout-step-one-base-state)
@@ -30,6 +31,7 @@ Tests covered in this flow:
 | Add one item to the cart | Sauce Labs Onesie | Item will be added successfully in the cart with total of 1 |
 | Add one item to the cart | Sauce Labs Fleece Jacket | Item will be added successfully in the cart with total of 2 |
 | Add one item to the cart | Sauce Labs Bike Light | Item will be added successfully in the cart with total of 3 |
+| Open the item detail page | Sauce Labs Bolt T-Shirt | Item detail page for this item is shown: <ul><li>Image</li><li>Title</li><li>Description</li><li>Price</li><li>Add to Cart button</li></ul> |
 | Add one item to the cart | Sauce Labs Bolt T-Shirt | Item will be added successfully in the cart with total of 4 |
 | Remove one item from cart | Sauce Labs Bolt T-Shirt | Item will be removed successfully from the cart with total of 3 |
 | Open the Cart Page | | The Cart Page should be open with 3 items in the list: <ul><li>Item: 'Sauce Labs Onesie' </li><li>Item: 'Sauce Labs Fleece Jacket'</li><li>Item: 'Sauce Labs Bike Light'</li></ul> |
