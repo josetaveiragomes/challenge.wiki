@@ -5,3 +5,4 @@ In this page you will find the list of all the bugs found in the application dur
 * [Incorrect app state after using the reset app state option](https://github.com/josetaveiragomes/challenge/wiki/%5BBUG%5D-Incorrect-app-state-after-using-the-reset-app-state-option)
 * [Incorrect item base state](https://github.com/josetaveiragomes/challenge/wiki/%5BBUG%5D-Incorrect-item-base-state)
 * [Incorrect cart base state](https://github.com/josetaveiragomes/challenge/wiki/%5BBUG%5D-Incorrect-cart-base-state)
+* [Change item quantity in cart is not working](https://github.com/josetaveiragomes/challenge/wiki/%5BBUG%5D-Change-item-quantity-in-cart-is-not-working)
