@@ -6,7 +6,7 @@ For all the flows in this page, we will be using 3 users.
 
 Pre-requirements: 
 * We are not logged in and in the Login Page
-* All actions should not take longer than 5 seconds (non functional requirements)
+* All actions should not take longer than 3 seconds (non functional requirements)
 * We will run this test 3 times, each for each user (`standard_user`, `problem_user` and `performance_glitch_user`)
 
 Tests covered in this flow:
