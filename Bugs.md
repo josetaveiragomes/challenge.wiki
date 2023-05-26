@@ -10,3 +10,4 @@ In this page you will find the list of all the bugs found in the application dur
 * [Performance issue on inventory page](https://github.com/josetaveiragomes/challenge/wiki/%5BBUG%5D-Performance-issue-on-inventory-page)
 * [Wrong item image](https://github.com/josetaveiragomes/challenge/wiki/%5BBUG%5D-Wrong-item-image)
 * [Adding or removing certain items is not possible](https://github.com/josetaveiragomes/challenge/wiki/%5BBUG%5D-Adding-or-removing-certain-items-is-not-possible)
+* [Item not found can be added to Cart](https://github.com/josetaveiragomes/challenge/wiki/%5BBUG%5D-Item-not-found-can-be-added-to-Cart)
