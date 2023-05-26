@@ -1,6 +1,6 @@
 # Full flow
 
-For all the flows in this page, we will be using 3 users.
+For all the flows on this page, we will be using 3 users.
 
 ## Happy Path
 
