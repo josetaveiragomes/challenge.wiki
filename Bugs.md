@@ -11,3 +11,4 @@ In this page you will find the list of all the bugs found in the application dur
 * [Wrong item image](https://github.com/josetaveiragomes/challenge/wiki/%5BBUG%5D-Wrong-item-image)
 * [Adding or removing certain items is not possible](https://github.com/josetaveiragomes/challenge/wiki/%5BBUG%5D-Adding-or-removing-certain-items-is-not-possible)
 * [Item not found can be added to Cart](https://github.com/josetaveiragomes/challenge/wiki/%5BBUG%5D-Item-not-found-can-be-added-to-Cart)
+* [Last name field cannot be written into](https://github.com/josetaveiragomes/challenge/wiki/%5BBUG%5D-Last-name-field-cannot-be-written-into)
