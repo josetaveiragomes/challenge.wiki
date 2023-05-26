@@ -1,9 +1,9 @@
 ## Steps to Reproduce
 
 1. Login in the app using the 'problem_user'
-2. Try to add `Sauce Labs Fleece Jacket` to the cart
-3. Add the `Sauce Labs Bike Light` to the cart
-4. Try to remove the `Sauce Labs Bike Light` from the cart
+2. Try to add `Sauce Labs Fleece Jacket` to the cart (in the inventory page)
+3. Add the `Sauce Labs Bike Light` to the cart (in the inventory page)
+4. Try to remove the `Sauce Labs Bike Light` from the cart (in the inventory page)
 
 ## Expected Behaviour
 
