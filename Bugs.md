@@ -12,3 +12,4 @@ In this page you will find the list of all the bugs found in the application dur
 * [Adding or removing certain items is not possible](https://github.com/josetaveiragomes/challenge/wiki/%5BBUG%5D-Adding-or-removing-certain-items-is-not-possible)
 * [Item not found can be added to Cart](https://github.com/josetaveiragomes/challenge/wiki/%5BBUG%5D-Item-not-found-can-be-added-to-Cart)
 * [Last name field cannot be written into](https://github.com/josetaveiragomes/challenge/wiki/%5BBUG%5D-Last-name-field-cannot-be-written-into)
+* [Interaction with filter does not work](https://github.com/josetaveiragomes/challenge/wiki/%5BBUG%5D-Interaction-with-filter-does-not-work)
