@@ -3,7 +3,7 @@
 1. Login in the app using the 'problem_user'
 2. Add the item `Sauce Labs Bike Light` to the cart
 3. Open the cart and proceed to the Checkout
-4. Try to fill in the fields in the CHeckout Step One Page
+4. Try to fill in the fields in the Checkout Step One Page
 
 ## Expected Behaviour
 
