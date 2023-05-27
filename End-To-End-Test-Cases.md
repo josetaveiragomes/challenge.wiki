@@ -14,7 +14,6 @@ Tests covered in this flow:
 * [Filter Options](https://github.com/josetaveiragomes/challenge/wiki/Filter-Test-Cases#scenario-outline-filter-options)
 * [Inventory base state](https://github.com/josetaveiragomes/challenge/wiki/Inventory-Test-Cases#scenario-inventory-base-state)
 * [Inventory add one item](https://github.com/josetaveiragomes/challenge/wiki/Inventory-Test-Cases#scenario-inventory-add-one-item)
-* [Inventory remove one item](https://github.com/josetaveiragomes/challenge/wiki/Inventory-Test-Cases#scenario-inventory-remove-one-item)
 * [Item base state](https://github.com/josetaveiragomes/challenge/wiki/Item-Test-Cases#scenario-item-base-state)
 * [Cart remove item](https://github.com/josetaveiragomes/challenge/wiki/Cart-Test-Cases#scenario-cart-remove-item)
 * [Cart has one item](https://github.com/josetaveiragomes/challenge/wiki/Cart-Test-Cases#scenario-cart-has-one-item)
