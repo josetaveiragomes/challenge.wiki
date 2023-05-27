@@ -13,6 +13,7 @@ Tests covered in this flow:
 * [Login with standard user](https://github.com/josetaveiragomes/challenge/wiki/Login---Test-Cases#scenario-login-button-state)
 * [Filter Options](https://github.com/josetaveiragomes/challenge/wiki/Filter-Test-Cases#scenario-outline-filter-options)
 * [Inventory base state](https://github.com/josetaveiragomes/challenge/wiki/Inventory-Test-Cases#scenario-inventory-base-state)
+* [Inventory remove one item](https://github.com/josetaveiragomes/challenge/wiki/Inventory-Test-Cases#scenario-inventory-remove-one-item)
 * [Inventory add one item](https://github.com/josetaveiragomes/challenge/wiki/Inventory-Test-Cases#scenario-inventory-add-one-item)
 * [Item base state](https://github.com/josetaveiragomes/challenge/wiki/Item-Test-Cases#scenario-item-base-state)
 * [Cart remove item](https://github.com/josetaveiragomes/challenge/wiki/Cart-Test-Cases#scenario-cart-remove-item)
@@ -27,6 +28,8 @@ Tests covered in this flow:
 | Log in with user | Use one of the three users | Log in is successful |
 | Change the filter | Name (Z to A) | The items should be in reverse alphabetical order |
 | Add one item to the cart | Sauce Labs Onesie | Item will be added successfully in the cart with total of 1 |
+| Add one item to the cart | Sauce Labs Fleece Jacket | Item will be added successfully in the cart with total of 2 |
+| Remove one item from the cart | Sauce Labs Fleece Jacket | Item will be removed successfully from the cart with total of 1 |
 | Add one item to the cart | Sauce Labs Fleece Jacket | Item will be added successfully in the cart with total of 2 |
 | Add one item to the cart | Sauce Labs Bike Light | Item will be added successfully in the cart with total of 3 |
 | Open the item detail page | Sauce Labs Bolt T-Shirt | Item detail page for this item is shown: <ul><li>Image</li><li>Title</li><li>Description</li><li>Price</li><li>Add to Cart button</li></ul> |
