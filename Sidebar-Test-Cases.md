@@ -16,6 +16,8 @@
   ## Scenario: Sidebar reset app state option
     Given the standard_user is logged in
     And the sidebar is open
+    And the filter is in `Name (Z to A)` state
+    And there is one item in the cart
     When he presses the 'Reset App State'
     Then the cart should be empty
     And the user should be redirected to the Inventory Page
