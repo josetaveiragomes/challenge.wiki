@@ -23,7 +23,7 @@ This sections lists all the possible improvements I found that could be made to 
 ## Cart Page
 
 * QTY should not be abbreviated, should be `Quantity` to provide clear information to the user.
-* The Description at the top of the table looks lost, this page would benefit from a UI/UX user experience review
+* The item list header at the top of the table looks lost, this page would benefit from a UI/UX user experience review
 * Items should have images displayed (It helps to identify the items, I may not know the items by name)
 * Changing quantities should be possible in this menu as well
 * There should be a total displayed in this page as well so the user knows the total before almost commiting to purchasing
