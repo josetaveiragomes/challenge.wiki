@@ -38,3 +38,5 @@ This sections lists all the possible improvements I found that could be made to 
 * Adding dark mode to the website as a whole
 * Checking the cart without having to switch pages (e.g. modal window or sidebar)
 * Adding a page for user personal information (e.g. first name, last name, post code, etc) so future purchases can be made easier
+* Some Ids are not unique
+* The Data Test values don't follow a set convention (there is camel case and kebab case, at least)
