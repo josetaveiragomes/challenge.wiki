@@ -40,3 +40,5 @@ This sections lists all the possible improvements I found that could be made to 
 * Adding a page for user personal information (e.g. first name, last name, post code, etc) so future purchases can be made easier
 * Some Ids are not unique
 * The Data Test values don't follow a set convention (there is camel case and kebab case, at least)
+* When trying to navigate directly using the url, we should have a generic 404 page instead of a blank page
+* It should not be possible to navigate to certain pages without following the normal flow of the application
