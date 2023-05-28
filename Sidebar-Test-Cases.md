@@ -1,3 +1,12 @@
+Summary
+This section has the test cases for the Sidebar component, which is not a page, but is commonly present in several pages. There are four interactions we can do on the sidebar, which are the following:
+* Use the `All Items` Option
+* Use the `About` Option
+* Use the `Logout` Option
+* Use the `Reset App State` Option
+
+They are pretty self explanatory, the first three redirect you either to the Inventory Page, the About saucelabs page or logs you out to the Login Page. However, the last one is different in this aspect and performs more interactions, for example, it empties the cart, resets the filter, etc. meaning it should put the app back in the initial state.
+
 # Feature: Sidebar links
 
   ## Scenario Outline: Sidebar redirect capabilites
