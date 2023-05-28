@@ -32,6 +32,6 @@ Note: The open item action will be tested in the Item Page test section.
   ## Scenario: Inventory remove one item
     Given the standard_user is logged in
     And on the Inventory Page with one item in the cart
-    When the user presses the Remove button of the item in the cart
+    When the user presses the Remove button of the item
     Then the Cart button should not have a badge with the number of items
-    And the Remove button for the item should now be a Add to Cart button
+    And the Remove button for the item should now be an Add to Cart button
