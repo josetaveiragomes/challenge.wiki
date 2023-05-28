@@ -1,6 +1,6 @@
 ## Summary
 
-This section has the test cases for the ItemPage. The interactions that can be done in this page are quite limited. We can add an item to the cart, remove an item from the cart. We should also take into consideration that this page has a base state we should also test (correct information displayed, title, description, price and so on).
+This section has the test cases for the Item Page. The interactions that can be done in this page are quite limited. We can add an item to the cart, remove an item from the cart. We should also take into consideration that this page has a base state we should also test (correct information displayed, title, description, price and so on).
 
 ## State Diagram
 
