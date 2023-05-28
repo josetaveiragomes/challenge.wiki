@@ -1,6 +1,6 @@
 ## Summary
 
-This section has the test cases for the filter component, which is not a page, but is used only in the Inventory Page. There are a total of four possible filters and a default one:
+This section has the test cases for the filter component, which is not a page, but is used only in the Inventory Page. There are a total of four possible filters with a default one:
 * Name (A to Z) (Default)
 * Name (Z to A) 
 * Price (low to high)
