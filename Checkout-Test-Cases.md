@@ -1,6 +1,6 @@
 ## Summary
 
-This section has the test cases for the Checkout Page (from One to Two to Complete). The Checkout Page Two and Complete Page are pretty straight forward, with almost no logic to test, only the base state as well and displayed information. As for Checkout Page One, we have to fill a form, which depending on the values used, may or may not trigger an error. Those cases are:
+This section has the test cases for the Checkout Page (from One to Two to Complete). The Checkout Page Two and Complete Page are pretty straight forward, with almost no logic to test, only the base state as well as correct displayed information. As for Checkout Page One, we have to fill a form, which depending on the values used, may or may not trigger an error. Those cases are:
 * Invalid First Name
 * Invalid Last Name
 * Invalid Postal Code
