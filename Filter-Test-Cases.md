@@ -1,3 +1,13 @@
+## Summary
+
+This section has the test cases for the filter component, which is not a page, but is used only in the Inventory Page. There are a total of four possible filters and a default one:
+* Name (A to Z) (Default)
+* Name (Z to A) 
+* Price (low to high)
+* Price (high to low)
+
+We should test all four different options and check if the items are ordered accordingly.
+
 # Feature: Filter
 
   ## Scenario Outline: Filter options
