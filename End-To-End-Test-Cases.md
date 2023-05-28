@@ -1,6 +1,8 @@
 ## Summary
 
-This section has the test cases for the Full Flow. We decided only to go with the Happy Path on this case, since the unhappy paths would be caught by a smaller and simpler number of tests (also automated). The Happy path flow, consists of TODO
+This section has the test cases for the Full Flow. We decided only to go with the Happy Path on this case, since the unhappy paths would be caught by a smaller and simpler number of tests (also automated). The Happy path flow, consists of logging in successfully, validating the base state of the inventory page and then interacting with the filter. After validating the filter works as intended, we add 2 items to the bag, remove 1 and then add 2 more. After that, we go into an item detail page, where we add it and remove it from the cart. Then we move along to the cart, where we remove 1 more item and move onto the checkout part. We fill the forms correctly and proceed until the purchase was completed successfuly.
+
+Note: The total price sum and taxes and other values are added together to see if the numbers add up correctly.
 
 ## State Diagram
 
