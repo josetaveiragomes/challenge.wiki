@@ -1,3 +1,19 @@
+## Summary
+
+This section has the test cases for the Checkout Page (from One to Two to Complete). The Checkout Page Two and Complete Page are pretty straight forward, with almost no logic to test, only the base state as well and displayed information. As for Checkout Page One, we have to fill a form, which depending on the values used, may or may not trigger an error. Those cases are:
+* Invalid First Name
+* Invalid Last Name
+* Invalid Postal Code
+* Empty First Name
+* Empty Last Name
+* Empty Postal Code
+
+These cases should display an error message when attemping to continue the flow. However, some are accepted (wrongly).
+
+## State Diagram
+
+![checkout drawio](https://github.com/josetaveiragomes/challenge/assets/103735071/e97a9147-2b99-4d44-9ade-24c8ac0bab2d)
+
 # Feature: Checkout Step One
 
   ## Scenario: Checkout Step One base state
