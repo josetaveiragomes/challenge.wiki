@@ -16,6 +16,8 @@ Tests covered in this flow:
 * [Inventory add one item](https://github.com/josetaveiragomes/challenge/wiki/Inventory-Test-Cases#scenario-inventory-add-one-item)
 * [Inventory remove one item](https://github.com/josetaveiragomes/challenge/wiki/Inventory-Test-Cases#scenario-inventory-remove-one-item)
 * [Item base state](https://github.com/josetaveiragomes/challenge/wiki/Item-Test-Cases#scenario-item-base-state)
+* [Item add one item](https://github.com/josetaveiragomes/challenge/wiki/Item-Test-Cases#scenario-item-add-one-item)
+* [Item remove one item](https://github.com/josetaveiragomes/challenge/wiki/Item-Test-Cases#scenario-item-remove-one-item)
 * [Cart remove item](https://github.com/josetaveiragomes/challenge/wiki/Cart-Test-Cases#scenario-cart-remove-item)
 * [Cart has one item](https://github.com/josetaveiragomes/challenge/wiki/Cart-Test-Cases#scenario-cart-has-one-item)
 * [Checkout Step One base state](https://github.com/josetaveiragomes/challenge/wiki/Checkout-Test-Cases#scenario-checkout-step-one-base-state)
