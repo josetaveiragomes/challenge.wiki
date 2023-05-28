@@ -11,7 +11,7 @@ This section has the test cases for the Session itself, which is not a page. Aft
   ## Scenario: Session cookie expires
 
     Given the user is logged in for more than 10 minutes
-    When he makes any interaction with the website
+    When he makes any interaction with the website (that requires the user to be logged in e.g. Open the Cart)
     Then he is redirected to the Login page
     And is logged out since the session expired
     And there should be a message stating: 'Session expired, please log in again.'
