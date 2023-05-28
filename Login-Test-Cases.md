@@ -1,3 +1,13 @@
+## Summary
+
+This section has the test cases for the Login Page. There are several test scenarios for this Page, we can either log in successfully or not. In case of a failed login we should check to see if the correct message is being shown. There are several error cases (for e.g.):
+* Missing Username
+* Missing Password
+* Lockedout User
+* Wrong Credentials
+
+So taking this into account we could have at least 5 different tests. I added an extra test to check the login button state, but it is debatable if it should be a test case or not since it will depend on qhat the requirements are.
+
 # Feature: Login
 
   ## Scenario: Login button state
