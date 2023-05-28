@@ -3,7 +3,7 @@
 Test cases have been created for all pages and interactions in each page and component. End to end tests have also been created to validate the complete flow in order to guarantee the application is working as intended for different users. 
 
 Below you can find a list of the test cases (by page):
-* [Login Test Cases](https://github.com/josetaveiragomes/challenge/wiki/Login---Test-Cases)
+* [Login Test Cases](https://github.com/josetaveiragomes/challenge/wiki/Login-Test-Cases)
 * [Inventory Test Cases](https://github.com/josetaveiragomes/challenge/wiki/Inventory-Test-Cases)
 * [Item Test Cases](https://github.com/josetaveiragomes/challenge/wiki/Item-Test-Cases)
 * [Cart Test Cases](https://github.com/josetaveiragomes/challenge/wiki/Cart-Test-Cases)

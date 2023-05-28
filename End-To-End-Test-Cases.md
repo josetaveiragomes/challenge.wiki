@@ -20,7 +20,7 @@ Pre-requirements:
 * We will run this test 3 times, each for each user (`standard_user`, `problem_user` and `performance_glitch_user`)
 
 Tests covered in this flow:
-* [Login with standard user](https://github.com/josetaveiragomes/challenge/wiki/Login---Test-Cases#scenario-login-button-state)
+* [Login with standard user](https://github.com/josetaveiragomes/challenge/wiki/Login-Test-Cases#scenario-login-button-state)
 * [Filter Options](https://github.com/josetaveiragomes/challenge/wiki/Filter-Test-Cases#scenario-outline-filter-options)
 * [Inventory base state](https://github.com/josetaveiragomes/challenge/wiki/Inventory-Test-Cases#scenario-inventory-base-state)
 * [Inventory add one item](https://github.com/josetaveiragomes/challenge/wiki/Inventory-Test-Cases#scenario-inventory-add-one-item)
