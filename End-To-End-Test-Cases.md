@@ -1,3 +1,11 @@
+## Summary
+
+This section has the test cases for the Full Flow. We decided only to go with the Happy Path on this case, since the unhappy paths would be caught by a smaller and simpler number of tests (also automated). The Happy path flow, consists of TODO
+
+## State Diagram
+
+![e2e drawio](https://github.com/josetaveiragomes/challenge/assets/103735071/f03c7ec8-6fb2-43bf-be9b-4de454f40420)
+
 # Full flow
 
 For all the flows on this page, we will be using 3 users.
