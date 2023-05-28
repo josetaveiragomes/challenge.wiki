@@ -1,3 +1,13 @@
+## Summary
+
+This section has the test cases for the Inventory Page. The interactions that can be done in this page are quite limited. We can add an item to the cart, remove an item from the cart and open an item. We should also take into consideration that this page has a base state we should also test (correct information displayed, default filter selected, and so on).
+
+Note: The open item action will be tested in the Item Page test section.
+
+## State Diagram
+
+![inventory drawio](https://github.com/josetaveiragomes/challenge/assets/103735071/a895a4c9-4c39-4657-83e3-da4ed69f867c)
+
 # Feature: Inventory
 
   ## Scenario: Inventory base state
