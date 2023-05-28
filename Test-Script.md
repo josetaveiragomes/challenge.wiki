@@ -1,9 +1,9 @@
 ## Summary
 
-In this section, you will find information related with the test script. The test script was organized in a compact table struture, to provide clear, simple and valuable information regarding the test script. In the table below you can find the following information:
-* Test cases (hyperlink)
-* Category to which these tests belong to
+In this section, you will find information related with the test script. The test script was organized in a compact table struture, to provide clear, simple and valuable information regarding the test script. In the table below you can find the following information (respectively):
 * The test case ID
+* Category to which the test cases belong to
+* Test case (hyperlink)
 * The result from the test case execution
 * A state representing if the test case was automated or not
 * The bugs associated with each test case (hyperlink)
