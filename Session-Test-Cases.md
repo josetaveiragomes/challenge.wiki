@@ -1,3 +1,11 @@
+## Summary
+
+This section has the test cases for the Session itself, which is not a page. After 10 minutes the cookie expires and we are automatically logged out when we try to perform an action which requires us to be logged in. We should note that, the items in the cart are saved between sessions.
+
+## State Diagram
+
+![session drawio](https://github.com/josetaveiragomes/challenge/assets/103735071/ca7f856c-c959-451c-9fda-5a78903b4864)
+
 # Feature: Session
 
   ## Scenario: Session cookie expires
