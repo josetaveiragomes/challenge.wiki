@@ -2,6 +2,11 @@
 
 This section has the test cases for the Item Page. The interactions that can be done in this page are quite limited. We can add an item to the cart, remove an item from the cart. We should also take into consideration that this page has a base state we should also test (correct information displayed, title, description, price and so on).
 
+## Testing Techniques Used
+
+The following testing techniques were used for these scenarios:
+* State Transition Testing
+
 ## State Diagram
 
 ![item drawio](https://github.com/josetaveiragomes/challenge/assets/103735071/8c1768ec-e55d-42a2-b27d-adea0e66a264)
