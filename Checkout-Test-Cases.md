@@ -10,6 +10,14 @@ This section has the test cases for the Checkout Page (from One to Two to Comple
 
 These cases should display an error message when attemping to continue the flow. However, some are accepted (wrongly).
 
+## Testing Techniques Used
+
+The following testing techniques were used for these scenarios:
+* Equivalence Partitioning
+* Decision Table Testing
+* State Transition Testing
+* Error Guessing
+
 ## State Diagram
 
 ![checkout drawio](https://github.com/josetaveiragomes/challenge/assets/103735071/e97a9147-2b99-4d44-9ade-24c8ac0bab2d)
