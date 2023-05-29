@@ -9,6 +9,11 @@ This section has the test cases for the Cart Page. There are several actions we 
 
 We should also test the base state, which in this particular case, does not have a proper placeholder or message for an empty cart state.
 
+## Testing Techniques Used
+
+The following testing techniques were used for these scenarios:
+* State Transition Testing
+
 ## State Diagram
 
 ![cart drawio](https://github.com/josetaveiragomes/challenge/assets/103735071/82134939-3678-43cd-961f-6075f7730907)
