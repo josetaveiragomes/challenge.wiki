@@ -8,6 +8,11 @@ This section has the test cases for the filter component, which is not a page, b
 
 We should test all four different options and check if the items are ordered accordingly.
 
+## Testing Techniques Used
+
+The following testing techniques were used for these scenarios:
+* Decision Table Testing
+
 # Feature: Filter
 
   ## Scenario Outline: Filter options
