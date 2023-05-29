@@ -4,6 +4,11 @@ This section has the test cases for the Inventory Page. The interactions that ca
 
 Note: The open item action will be tested in the Item Page test section.
 
+## Testing Techniques Used
+
+The following testing techniques were used for these scenarios:
+* State Transition Testing
+
 ## State Diagram
 
 ![inventory drawio](https://github.com/josetaveiragomes/challenge/assets/103735071/a895a4c9-4c39-4657-83e3-da4ed69f867c)
