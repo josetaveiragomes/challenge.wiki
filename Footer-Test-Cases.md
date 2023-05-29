@@ -7,6 +7,11 @@ This section has the test cases for the Footer component, which is not a page, b
 
 It's just simple url redirects but should guarantee the user is going to the correct place, nonetheless.
 
+## Testing Techniques Used
+
+The following testing techniques were used for these scenarios:
+* Decision Table Testing
+
 # Feature: Footer social links
 
   ## Scenario Outline: Social links redirect
