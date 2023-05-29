@@ -4,6 +4,14 @@ This section has the test cases for the Full Flow. We decided only to go with th
 
 Note: The total price sum and taxes and other values are added together to see if the numbers add up correctly.
 
+## Testing Techniques Used
+
+The following testing techniques were used for these scenarios:
+* Equivalence Partitioning
+* Decision Table Testing
+* State Transition Testing
+* Error Guessing
+
 ## State Diagram
 
 ![e2e drawio](https://github.com/josetaveiragomes/challenge/assets/103735071/f03c7ec8-6fb2-43bf-be9b-4de454f40420)
