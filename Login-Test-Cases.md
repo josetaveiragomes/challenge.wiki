@@ -8,6 +8,13 @@ This section has the test cases for the Login Page. There are several test scena
 
 So taking this into account we could have at least 5 different tests. I added an extra test to check the login button state, but it is debatable if it should be a test case or not since it will depend on qhat the requirements are.
 
+## Testing Techniques Used
+
+The following testing techniques were used for these scenarios:
+* Equivalence Partitioning
+* Decision Table Testing
+* State Transition Testing
+
 ## State Diagram
 
 ![login drawio](https://github.com/josetaveiragomes/challenge/assets/103735071/4142475c-09a8-46fb-99ce-98abf01fae8b)
